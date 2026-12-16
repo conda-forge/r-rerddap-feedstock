@@ -3,7 +3,7 @@
 
 package:
   name: r-rerddap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 064f541e73b05c29cbd5ea26da9b1efbb9464766cc89efa6bcba0a051066dd99
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
